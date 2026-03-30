@@ -21,12 +21,11 @@ Connect your AI assistant to Google Play. Search for apps, inspect metadata, lis
 
 **1. Install**
 
-Download a binary from the [releases page](https://github.com/galimru/apkdl-mcp/releases), or build from source:
-
 ```bash
-make build
-make install
+curl -sSL https://galimru.github.io/apkdl-mcp/install.sh | sh
 ```
+
+Or download a binary from the [releases page](https://github.com/galimru/apkdl-mcp/releases).
 
 **2. Connect to Claude Desktop**
 
